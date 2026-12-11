@@ -14,6 +14,7 @@
     --soil-dark: #362820;
     --sprout: #6b9a4f;
     --sprout-dark: #4f7a38;
+    --leaf: #4e8a3e;
     --ink: #3a3229;
   }
   * { box-sizing: border-box; }
@@ -59,9 +60,9 @@
 </style>
 </head>
 <body>
-  <!-- BONSAI STAGE: 1 (種が発芽した) -->
+  <!-- BONSAI STAGE: 2 (双葉の間から最初の本葉が出た) -->
   <div class="stage">
-    <svg viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="鉢の土から双葉が芽吹いている盆栽の絵">
+    <svg viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="鉢の土から芽が伸び、双葉の上に最初の本葉が開いた盆栽の絵">
       <!-- pot -->
       <path d="M 130 260 L 270 260 L 250 320 L 150 320 Z" fill="var(--pot)" />
       <path d="M 150 320 L 250 320 L 246 330 L 154 330 Z" fill="var(--pot-dark)" />
@@ -74,12 +75,18 @@
 
       <!-- sprout -->
       <g id="sprout">
-        <path d="M 200 250 C 198 236 200 224 200 214" stroke="var(--sprout-dark)" stroke-width="3" fill="none" stroke-linecap="round" />
-        <path d="M 200 220 C 186 216 176 222 172 232 C 184 234 194 230 200 220 Z" fill="var(--sprout)" />
-        <path d="M 200 220 C 214 214 226 218 231 228 C 219 232 208 228 200 220 Z" fill="var(--sprout)" />
+        <!-- stem: 双葉の上へ少し伸びた -->
+        <path d="M 200 250 C 198 236 200 222 200 212 C 200 204 201 198 201 192" stroke="var(--sprout-dark)" stroke-width="3" fill="none" stroke-linecap="round" />
+        <!-- cotyledons (双葉): 役目を終えつつあり、少し垂れて色が褪せる -->
+        <path d="M 200 222 C 186 220 176 227 173 237 C 185 238 195 233 200 222 Z" fill="var(--sprout)" opacity="0.85" />
+        <path d="M 200 222 C 214 218 225 223 229 233 C 217 236 207 231 200 222 Z" fill="var(--sprout)" opacity="0.85" />
+        <!-- first true leaves (本葉): 縁にぎざぎざのある小さな葉 -->
+        <path d="M 201 194 C 196 186 188 182 181 183 L 184 186 L 180 188 L 185 190 L 182 193 C 189 196 196 197 201 194 Z" fill="var(--leaf)" />
+        <path d="M 201 194 C 206 185 214 180 221 180 L 218 184 L 222 186 L 217 188 L 220 191 C 213 195 206 197 201 194 Z" fill="var(--leaf)" />
+        <path d="M 201 194 L 186 187 M 201 194 L 216 184" stroke="var(--sprout-dark)" stroke-width="0.8" opacity="0.6" />
       </g>
     </svg>
   </div>
-  <p class="caption">day <span class="day">1</span> — 種から、双葉が顔を出した。</p>
+  <p class="caption">day <span class="day">2</span> — 双葉のあいだから、最初の本葉がひらいた。</p>
 </body>
 </html>
