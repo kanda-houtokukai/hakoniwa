@@ -14,6 +14,8 @@
     --soil-dark: #362820;
     --sprout: #6b9a4f;
     --sprout-dark: #4f7a38;
+    --leaf: #3f7a3a;
+    --leaf-vein: #2f5e2b;
     --ink: #3a3229;
   }
   * { box-sizing: border-box; }
@@ -59,9 +61,9 @@
 </style>
 </head>
 <body>
-  <!-- BONSAI STAGE: 1 (種が発芽した) -->
+  <!-- BONSAI STAGE: 2 (本葉が一対ひらいた) -->
   <div class="stage">
-    <svg viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="鉢の土から双葉が芽吹いている盆栽の絵">
+    <svg viewBox="0 0 400 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="鉢の土から伸びた苗に、双葉と小さな本葉が一対ひらいている盆栽の絵">
       <!-- pot -->
       <path d="M 130 260 L 270 260 L 250 320 L 150 320 Z" fill="var(--pot)" />
       <path d="M 150 320 L 250 320 L 246 330 L 154 330 Z" fill="var(--pot-dark)" />
@@ -74,12 +76,20 @@
 
       <!-- sprout -->
       <g id="sprout">
-        <path d="M 200 250 C 198 236 200 224 200 214" stroke="var(--sprout-dark)" stroke-width="3" fill="none" stroke-linecap="round" />
+        <path d="M 200 250 C 198 236 200 222 199 210 C 198 202 200 196 200 192" stroke="var(--sprout-dark)" stroke-width="3" fill="none" stroke-linecap="round" />
+        <!-- cotyledons (双葉) -->
         <path d="M 200 220 C 186 216 176 222 172 232 C 184 234 194 230 200 220 Z" fill="var(--sprout)" />
         <path d="M 200 220 C 214 214 226 218 231 228 C 219 232 208 228 200 220 Z" fill="var(--sprout)" />
+        <!-- first true leaves (本葉) -->
+        <g id="true-leaves">
+          <path d="M 200 194 C 194 184 186 180 178 181 C 180 186 182 190 186 193 C 182 194 184 198 190 198 C 194 198 198 196 200 194 Z" fill="var(--leaf)" />
+          <path d="M 200 194 C 192 190 186 186 181 183" stroke="var(--leaf-vein)" stroke-width="0.8" fill="none" stroke-linecap="round" />
+          <path d="M 200 194 C 206 183 214 178 223 178 C 221 184 219 188 215 191 C 219 193 216 197 210 197 C 206 197 202 196 200 194 Z" fill="var(--leaf)" />
+          <path d="M 200 194 C 208 189 214 184 220 180" stroke="var(--leaf-vein)" stroke-width="0.8" fill="none" stroke-linecap="round" />
+        </g>
       </g>
     </svg>
   </div>
-  <p class="caption">day <span class="day">1</span> — 種から、双葉が顔を出した。</p>
+  <p class="caption">day <span class="day">2</span> — 長い眠りのあと、本葉が一対ひらいた。</p>
 </body>
 </html>
